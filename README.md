@@ -1,4 +1,12 @@
-## Hi there 👋
+## Helloooo 👋
+
+My name is Claire. I am a junior at St. Lawrence University in Canton, NY.
+
+I am working on my Biology major, while minoring in Public Health :hospital: and Statistics :bar_chart:
+
+I am particularly interested in working with epidemiological data. 
+
+Follow me on LinkedIn at: www.linkedin.com/in/claire-mcfarland-157292340
 
 <!--
 **chmcfa23/chmcfa23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
